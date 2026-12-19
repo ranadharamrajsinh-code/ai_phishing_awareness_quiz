@@ -1,0 +1,11 @@
+body{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;display:flex;justify-content:center;padding:24px;margin:0}
+.card{background:#1e293b;max-width:480px;width:100%;border-radius:16px;padding:28px}
+h1{font-size:24px}
+input[type=password],input[type=text]{width:100%;box-sizing:border-box;padding:14px;border-radius:10px;border:1px solid #475569;background:#0f172a;color:#fff;font-size:16px}
+.show{display:block;margin:10px 0;color:#94a3b8}
+.meter{height:12px;background:#334155;border-radius:99px;overflow:hidden;margin:14px 0 6px}
+#bar{height:100%;width:0;background:#ef4444;transition:width .3s,background .3s}
+#label{font-weight:700}
+#tips{color:#fbbf24;line-height:1.7}
+.rules{color:#94a3b8;font-size:14px}
+</style>

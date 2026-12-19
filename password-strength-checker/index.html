@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Strength Checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1>🔐 Password Strength Checker</h1>
+  <p>Type a <strong>sample</strong> password. It is checked only in your browser — nothing is sent or saved.</p>
+  <input type="password" id="password" placeholder="Type sample password" autocomplete="off">
+  <label class="show"><input type="checkbox" id="show"> Show password</label>
+  <div class="meter"><div id="bar"></div></div>
+  <p id="label">Start typing…</p>
+  <ul id="tips"></ul>
+  <p class="rules">Use a different password for every account. Turn on 2FA. Never share OTPs.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
